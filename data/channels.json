@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generator": "tv-scrap/scrape-channels",
-  "generatedAt": "2026-12-08T10:23:01.975Z",
+  "generatedAt": "2026-12-08T10:50:39.009Z",
   "count": 331,
   "channels": [
     {
@@ -987,6 +987,15 @@
           "channel_referer": "https://yourtime.tv",
           "channel_origin": null,
           "country": "worldwide",
+          "isvip": 0
+        },
+        {
+          "ID": 3046326,
+          "title": "سرور مناسب ایران ۲",
+          "channel_url": "https://cp13.adabmedia.com/hls/ytime/stream.m3u8",
+          "channel_referer": "https://mytvsat.tv",
+          "channel_origin": null,
+          "country": "iran",
           "isvip": 0
         }
       ]
