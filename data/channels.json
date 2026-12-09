@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generator": "tv-scrap/scrape-channels",
-  "generatedAt": "2026-12-08T10:50:39.009Z",
+  "generatedAt": "2026-12-09T16:00:20.001Z",
   "count": 331,
   "channels": [
     {
@@ -575,6 +575,15 @@
           "ID": 9630087,
           "title": "سرورمناسب ایران۱",
           "channel_url": "https://cp12.adabmedia.com/hls/khatereh/stream.m3u8",
+          "channel_referer": "https://mytvsat.tv",
+          "channel_origin": null,
+          "country": "iran",
+          "isvip": 0
+        },
+        {
+          "ID": 6703631,
+          "title": "سرورمناسب ایران۱",
+          "channel_url": "https://cp13.adabmedia.com/hls/khatereh/stream.m3u8",
           "channel_referer": "https://mytvsat.tv",
           "channel_origin": null,
           "country": "iran",
