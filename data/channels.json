@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generator": "tv-scrap/scrape-channels",
-  "generatedAt": "2026-12-09T16:00:20.001Z",
+  "generatedAt": "2026-12-10T17:47:24.059Z",
   "count": 331,
   "channels": [
     {
@@ -2437,6 +2437,24 @@
           "ID": 5453558,
           "title": "سرورمناسب ایران۲",
           "channel_url": "http://46.245.122.7:8080/hls/fx1/stream.m3u8",
+          "channel_referer": "https://mytvsat.tv",
+          "channel_origin": null,
+          "country": "iran",
+          "isvip": 0
+        },
+        {
+          "ID": 1402796,
+          "title": "Server (mytvsat)",
+          "channel_url": "https://fxhls.wns.live/hls/stream.m3u8",
+          "channel_referer": "https://fxtv1.wns.live",
+          "channel_origin": null,
+          "country": null,
+          "isvip": 0
+        },
+        {
+          "ID": 8471656,
+          "title": "سرورمناسب ایران1",
+          "channel_url": "https://cp13.adabmedia.com/hls/fx1/stream.m3u8",
           "channel_referer": "https://mytvsat.tv",
           "channel_origin": null,
           "country": "iran",
